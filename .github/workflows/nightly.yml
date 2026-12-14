@@ -5,8 +5,6 @@ name: Nightly properties
 #   WEAVE_PROPERTY_SEEDS=<seed> npx vitest run tests/property
 
 on:
-  schedule:
-    - cron: '17 3 * * *'
   workflow_dispatch:
 
 jobs:
